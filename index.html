@@ -1,83 +1,260 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蔡宇恩的個人網站</title>
+</head>
+<body>
+  
+</body>
+</html><html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>蔡宇恩的個人網站</title>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>蔡宇恩個人網站</title>
   </head>
   <body>
-    <nav id="navbar">
-      <div class="container">
-        <h1 class="logo">YUEN<span>TSAI</span></h1>
-        <ul>
-          <li><a href="#home">首頁</a></li>
-          <li><a href="#about">關於我</a></li>
-          <li><a href="#portfolio">作品集</a></li>
-          <li><a href="#contact">聯絡我</a></li>
-        </ul>
-      </div>
-    </nav>
-
-    <header id="home">
-      <div class="hero-content">
-        <h2>我是蔡宇恩</h2>
-        <p>這是我的個人網頁</p>
-        <a href="#portfolio" class="btn-main">查看我的成果</a>
-      </div>
-    </header>
-
-    <section id="about">
-      <div class="container">
-        <h2 class="section-title">關於我</h2>
-        <div class="about-info">
-          <div class="about-img">
-            <img src="img/me.jpg" alt="蔡宇恩" />
-          </div>
-          <div class="about-text">
-            <h3>我是蔡宇恩</h3>
-            <p>目前正在學習網頁前端開發，掌握 HTML、CSS 與基礎</p>
-          </div>
+    <div class="container">
+      <nav
+        id="header"
+        style="
+          box-shadow: rgba(47, 0, 255, 0.966) 0px 1px 6px;
+          height: 70px;
+          line-height: 70px;
+        "
+      >
+        <div class="nav-logo">
+          <p class="nav-name">Portfolio</p>
         </div>
-      </div>
-    </section>
-
-    <section id="portfolio" class="bg-light">
-      <div class="container">
-        <h2 class="section-title">課程作品</h2>
-        <div class="grid">
-          <div class="project-card">
-            <img src="img/p1.jpg" alt="作品1" />
-            <h4>靜態網頁練習</h4>
-          </div>
-          <div class="project-card">
-            <img src="img/p2.jpg" alt="作品2" />
-            <h4>CSS 佈局練習</h4>
-          </div>
-          <div class="project-card">
-            <img src="img/p3.jpg" alt="作品3" />
-            <h4>響應式網頁</h4>
-          </div>
+        <div class="nav-menu" id="myNavMenu">
+          <ul class="nav_menu_list">
+            <li class="nav_list">
+              <a href="#home" class="nav-link active-link">首頁</a>
+              <div class="circle"></div>
+            </li>
+            <li class="nav_list">
+              <a href="#about" class="nav-link">關於我</a>
+              <div class="circle"></div>
+            </li>
+            <li class="nav_list">
+              <a href="#skills" class="nav-link">技術</a>
+              <div class="circle"></div>
+            </li>
+            <li class="nav_list">
+              <a href="#contact" class="nav-link">作品集</a>
+              <div class="circle"></div>
+            </li>
+          </ul>
         </div>
-      </div>
-    </section>
-
-    <footer id="contact">
-      <div class="container">
-        <h3>聯絡我</h3>
-        <p>學號：(請填寫學號)</p>
-        <p>Email: oliver721003@gmail.com</p>
-        <div class="social">
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-github"></i></a>
+        <div class="nav-button">
+          <button class="btn">
+            下載履歷 <i class="fa-regular fa-file-pdf"></i>
+          </button>
         </div>
-        <p>&copy; 2025蔡宇恩</p>
-      </div>
-    </footer>
-
-    <script src="js/main.js"></script>
+      </nav>
+      <main class="wrapper">
+        <section class="featured-box" id="home">
+          <div class="featured-text">
+            <div class="featured-text-card">
+              <span>蔡宇恩</span>
+            </div>
+            <div class="featured-name">
+              <p>我是個呆呆的大一生</p>
+            </div>
+            <div class="featured-text-info">
+              <p>這是我跟AI還有好心得同學用出來的網站</p>
+            </div>
+            <div class="featured-text-btn">
+              <button class="btn blue-btn">Hire Me</button>
+              <button class="btn">
+                下載履歷 <i class="fa-regular fa-file-pdf"></i>
+              </button>
+            </div>
+            <div class="social_icons">
+              <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+              <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+              <div class="icon"><i class="fa-brands fa-github"></i></div>
+            </div>
+          </div>
+          <div class="featured-image">
+            <div class="image">
+              <img src="./src/scss/IMG_2323.JPG" alt="" />
+            </div>
+          </div>
+        </section>
+        <section class="section" id="about">
+          <div class="top-header">
+            <h1>關於我</h1>
+          </div>
+          <div class="row">
+            <div class="col">
+              <div class="about-info">
+                <h3>自我介紹</h3>
+                <p>我目前第一次學習網頁設計，上課幾乎聽不懂，回去只能照著影片抄，如果可以下學期再去嘗試學習逃離新手村
+</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="education">
+                <h3>教育程度</h3>
+                <div class="resume-item">
+                  <strong>高雄市立左營高中</strong>
+                  <strong>2022/9 ~ 2025/6</strong>
+                </div>
+                <div class="resume-item">
+                  <strong>銘傳大學 資訊管理學系 學士</strong>
+                  <strong>還在學中</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section" id="skills">
+          <div class="top-header">
+            <h1>技術</h1>
+          </div>
+          <div class="skills-container">
+            <div class="skill-item">
+              <span class="skill">
+                <span>Git</span>
+                <span class="value">20%</span>
+              </span>
+              <div class="progress-bar-wrap">
+                <div
+                  class="progress-bar"
+                  aria-valuenow="40"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  style="width: 40%"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill">
+                <span>HTML</span>
+                <span class="value">30%</span>
+              </span>
+              <div class="progress-bar-wrap">
+                <div
+                  class="progress-bar"
+                  aria-valuenow="50"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  style="width: 50%"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill">
+                <span>JavaScript</span>
+                <span class="value">50%</span>
+              </span>
+              <div class="progress-bar-wrap">
+                <div
+                  class="progress-bar"
+                  aria-valuenow="50"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  style="width: 50%"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill">
+                <span>CSS</span>
+                <span class="value">40%</span>
+              </span>
+              <div class="progress-bar-wrap">
+                <div
+                  class="progress-bar"
+                  aria-valuenow="60"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  style="width: 60%"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill">
+                <span>Java</span>
+                <span class="value">40%</span>
+              </span>
+              <div class="progress-bar-wrap">
+                <div
+                  class="progress-bar"
+                  aria-valuenow="60"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  style="width: 60%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section" id="contact">
+          <div class="top-header">
+            <h1>作品集</h1>
+          </div>
+          <div class="grid">
+            <div class="item">
+                <h4>作品 1</h4>
+                <strong>學習中</strong>
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+            </div>
+            <div class="item">
+              <h4>作品 2</h4>
+              <strong>學習中</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 3</h4>
+              <strong>學習中</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="item">
+              <h4>作品 4</h4>
+              <strong>學習中</strong>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="middle-footer">
+          <ul class="footer-menu">
+            <li class="footer_menu_list">
+              <a href="#home">首頁</a>
+            </li>
+            <li class="footer_menu_list">
+              <a href="#about">關於我</a>
+            </li>
+            <li class="footer_menu_list">
+              <a href="#skills">技術</a>
+            </li>
+            <li class="footer_menu_list">
+              <a href="#contact">作品集</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-social-icons">
+          <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+          <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+          <div class="icon"><i class="fa-brands fa-github"></i></div>
+        </div>
+        <div class="bottom-footer">
+          <p>Copyright © 2026</p>
+        </div>
+      </footer>
+    </div>
+    <script src="./main.js"></script>
   </body>
 </html>
